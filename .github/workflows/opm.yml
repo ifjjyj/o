@@ -1,4 +1,4 @@
-name: 360T7 ops
+name: 360T7 opm
 on:
   workflow_dispatch:
 env:
