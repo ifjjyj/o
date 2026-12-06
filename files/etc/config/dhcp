@@ -23,6 +23,8 @@ config dhcp 'lan'
 	option limit '150'
 	option leasetime '12h'
 	option dhcpv4 'server'
+	option ra 'hybrid'
+	option dhcpv6 'hybrid'
 
 config dhcp 'wan'
 	option interface 'wan'
