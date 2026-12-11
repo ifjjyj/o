@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
 env:
   OPENWRT_VERSION: "25.12.6"
-  SINGBOX_VERSION: "1.14.7"
+  SINGBOX_VERSION: "1.14.9"
   TARGET: "mediatek/filogic"
   PROFILE: "qihoo_360t7"
   ARCH: "aarch64_cortex-a53"
@@ -57,7 +57,7 @@ jobs:
       - name: 🔌 Setup momo feed
         run: |
           set -euo pipefail
-          MOMO_BASE="https://momomomo.pages.dev"
+          MOMO_BASE="https://mosb.pages.dev"
           OPENWRT_BRANCH="openwrt-${OPENWRT_VERSION%.*}"
           MOMO_FEED_URL="${MOMO_BASE}/${OPENWRT_BRANCH}/${ARCH}/momo/packages.adb"
           echo ">>> [1/2] 安装 momo 签名公钥..."
