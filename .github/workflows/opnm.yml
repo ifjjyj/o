@@ -4,6 +4,7 @@ on:
 env:
   OPENWRT_VERSION: "25.12.6"
   SINGBOX_VERSION: "1.14.9"
+  MIHOMO_VERSION: "1.19.35"
   TARGET: "mediatek/filogic"
   PROFILE: "qihoo_360t7"
   ARCH: "aarch64_cortex-a53"
@@ -225,7 +226,8 @@ jobs:
           | 项目 | 值 |
           |------|-----|
           | OpenWrt 版本 | ${OPENWRT_VERSION} |
-          | sing-box 版本 | ${SINGBOX_VERSION}（覆盖 momo 内置版本） |
+          | sing-box版本 | ${SINGBOX_VERSION} |
+          | mihomo  版本 | ${MIHOMO_VERSION}  |
           | 构建时间 | ${BUILD_TIME} |
           | 文件大小 | ${FILESIZE} |
           | SHA256 | \`${SHA256}\` |
