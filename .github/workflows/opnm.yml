@@ -88,6 +88,7 @@ jobs:
           fi
           echo ">>> 配置文件：${REPO_CONF}"
           echo ">>> feed URL：${MOMO_FEED_URL}"
+          sed -i '/\/momo\//d' "${REPO_CONF}"
           echo "${MOMO_FEED_URL}" >> "${REPO_CONF}"
           echo ">>> 注册后 repositories 内容："
           cat "${REPO_CONF}"
