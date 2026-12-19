@@ -70,8 +70,11 @@ jobs:
             echo "❌ 未找到任何 keys 目录"; exit 1
           fi
           echo ">>> keys 目录：${APK_KEYS_DIR}"
-          wget -q "${MOMO_BASE}/public-key.pem" \
-               -O "${APK_KEYS_DIR}/momo.pem"
+          wget -q "${MOMO_BASE}/public-key.pem" -O /tmp/momo.pem
+          find imagebuilder -name "keys" -type d | while read -r KEYS_DIR; do
+            cp /tmp/momo.pem "${KEYS_DIR}/momo.pem"
+          done
+          
           echo ">>> 公钥已安装 ✅"
           echo ">>> [2/2] 注册 momo feed..."
           REPO_CONF=$(find imagebuilder -maxdepth 2 \
