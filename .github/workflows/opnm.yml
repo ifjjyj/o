@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
 env:
   OPENWRT_VERSION: "25.12.7"
-  SINGBOX_VERSION: "1.14.10"
+  SINGBOX_VERSION: "1.14.11"
   MIHOMO_VERSION: "1.19.35"
   TARGET: "mediatek/filogic"
   PROFILE: "qihoo_360t7"
